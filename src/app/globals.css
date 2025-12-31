@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rich-black: #0a0a0a;
+  --color-soft-charcoal: #111111;
+  --color-off-white: #f0f0f0;
+  --color-muted-grey: #999999;
+  --color-ember-gold: #c5a065;
+  --color-cream-white: #fafaf5;
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-lato);
+  --font-jp: var(--font-noto-jp);
+}
+
+/* Explicit fallback for background color if Tailwind variable mapping fails */
+.bg-cream-white {
+  background-color: #fafaf5;
+}
+
+/* Custom Base Styles */
+body {
+  background-color: var(--color-rich-black);
+  color: var(--color-off-white);
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+}
+
+/* Lenis Recommended Styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
