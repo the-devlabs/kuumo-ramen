@@ -29,8 +29,8 @@ export default function Hero() {
                     transition={{ duration: 1, delay: 0.5, ease: "easeOut" }}
                     className="text-3xl md:text-5xl lg:text-6xl font-serif leading-tight text-off-white"
                 >
-                    Fire, tradition, and the most exclusive wagyū transport us to a small
-                    sumibiyaki in Kyoto.
+                    Authentic ramen and Japanese cuisine, bringing the vibrant flavors
+                    of Kyoto to DLF Mypad Lucknow.
                 </motion.p>
             </div>
 

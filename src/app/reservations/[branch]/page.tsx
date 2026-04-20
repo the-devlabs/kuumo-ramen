@@ -16,32 +16,32 @@ const branchData: Record<string, {
     heritage: string;
     speciality: string;
 }> = {
-    japan: {
-        name: "Aurum Kyoto",
-        city: "Kyoto",
-        description: "The birthplace of our tradition. Experience the authentic sumibiyaki in its purest form.",
-        heroImage: "/assets/reservations/japan_interior.png",
-        foodImage: "/assets/reservations/japan_food.png",
-        heritage: "Founded in 1930s Kyoto, Aurum Junshinken began as a humble tavern. It preserved the ancient style of charcoal grilling when modern gas stoves took over Japan.",
-        speciality: "Matsusaka A5 Wagyu Beef - The holy grail of beef, sourced directly from Ito Ranch.",
+    "main-dining": {
+        name: "Main Dining",
+        city: "DLF Mypad, Lucknow",
+        description: "The vibrant heart of Kumo Ramen. Experience our authentic atmosphere.",
+        heroImage: "/pic-1.webp",
+        foodImage: "/pic-4.webp",
+        heritage: "Experience the lively, bustling energy of a traditional Japanese ramen shop right here in Lucknow.",
+        speciality: "Our signature bowls of ramen, crafted with rich, slow-simmered broth.",
     },
-    paris: {
-        name: "Marie Aurum",
-        city: "Paris",
-        description: "A fusion of Japanese mastery and French elegance.",
-        heroImage: "/assets/reservations/paris_interior.png",
-        foodImage: "/assets/reservations/paris_food.png",
-        heritage: "Bringing the silence and respect of the Japanese table to the vibrant culinary heart of Paris.",
-        speciality: "Shizuoka Crown Melon - The most expensive fruit in the world, served with French artistic flair.",
+    "chefs-counter": {
+        name: "Chef's Counter",
+        city: "DLF Mypad, Lucknow",
+        description: "An intimate view of culinary mastery.",
+        heroImage: "/pic-3.webp",
+        foodImage: "/pic-2.webp",
+        heritage: "Watch our talented chefs handcraft each bowl of ramen and prepare delicate Japanese dishes right before your eyes.",
+        speciality: "An exclusive tasting menu featuring our most premium seasonal ingredients.",
     },
-    india: {
-        name: "Aurum Mumbai",
-        city: "Mumbai",
-        description: "Where fire encounters spice. A bold reinterpretation of heritage.",
-        heroImage: "/assets/reservations/india_interior.png",
-        foodImage: "/assets/reservations/india_food.png",
-        heritage: "A bold step into the vibrant culture of India, blending strict Japanese grilling techniques with locally sourced spices.",
-        speciality: "Charcoal Grilled Fusion - Traditional yakitori elevated with subtle Indian spice blends.",
+    "private-room": {
+        name: "Private Room",
+        city: "DLF Mypad, Lucknow",
+        description: "Exclusive dining for special occasions.",
+        heroImage: "/pic-5.webp",
+        foodImage: "/pic-6.webp",
+        heritage: "A serene, private space designed for you to enjoy our authentic Japanese cuisine with your closest friends and family.",
+        speciality: "A curated family-style feast tailored to your group's preferences.",
     },
 };
 

@@ -5,12 +5,12 @@ import Image from "next/image";
 
 export default function Chef({ id }: { id?: string }) {
     return (
-        <section id={id} className="sticky top-0 z-0 min-h-screen w-full bg-cream-white py-24 px-6 md:px-12 flex items-center justify-center">
-            <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+        <section id={id} className="sticky top-0 z-0 min-h-screen w-full bg-cream-white py-20 md:py-24 px-6 md:px-12 flex items-center justify-center">
+            <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-20 items-center w-full">
                 {/* Left Column: Image */}
-                <div className="relative aspect-[3.5/4] w-full md:aspect-[3/4] overflow-hidden">
+                <div className="relative w-full aspect-[3/4] overflow-hidden max-h-[65vh]">
                     <Image
-                        src="/assets/chef_chiho.png"
+                        src="/chef-kumo.png"
                         alt="Chef Chiho Murata"
                         fill
                         className="object-cover object-top"
@@ -18,16 +18,16 @@ export default function Chef({ id }: { id?: string }) {
                 </div>
 
                 {/* Right Column: Biography */}
-                <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-12">
+                <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-8 md:space-y-12">
                     {/* Header */}
-                    <div className="flex flex-col items-center md:items-start gap-4">
-                        <span className="text-rich-black text-lg tracking-[0.2em] font-serif uppercase">
-                            Aurum
+                    <div className="flex flex-col items-center md:items-start gap-3 md:gap-4">
+                        <span className="text-rich-black text-base md:text-lg tracking-[0.2em] font-serif uppercase">
+                            Kumo Ramen
                         </span>
                         <span className="text-ember-gold text-sm tracking-widest font-jp">
                             村田知穂
                         </span>
-                        <h2 className="text-4xl md:text-5xl font-serif text-rich-black tracking-wider uppercase">
+                        <h2 className="text-3xl md:text-5xl font-serif text-rich-black tracking-wider uppercase">
                             Chiho Murata
                         </h2>
                     </div>
@@ -38,13 +38,13 @@ export default function Chef({ id }: { id?: string }) {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.8, delay: 0.2 }}
-                        className="space-y-6 text-rich-black/80 font-sans leading-relaxed tracking-wide text-sm md:text-base max-w-lg"
+                        className="space-y-4 md:space-y-6 text-rich-black/80 font-sans leading-relaxed tracking-wide text-sm md:text-base max-w-lg"
                     >
                         <p>
-                            Chiho was born in 1995 in the small city of Fukuroi, 220 km south of Tokyo, in Shizuoka Prefecture. Driven by a desire to improve her Spanish, she moved to Barcelona in 2015 to study humanities.
+                            Chiho was born in 1995 in the small city of Fukuroi, 220 km south of Tokyo, in Shizuoka Prefecture. Driven by a passion for sharing authentic Japanese cuisine, she moved to India to bring her culinary vision to life.
                         </p>
                         <p>
-                            A year later, she met Ignasi Elías and began collaborating with Aurum, officially joining the team part-time in 2018. Shortly after, she took on the role of executive chef and, together with Elías, led some of the most notable innovations in the industry: the importation of Crown Melon from Fukuroi and Matsusaka Beef from its most exclusive farm, Ito Ranch.
+                            She joined Kumo Ramen as our executive chef, helping to refine our authentic ramen recipes and bring true Japanese flavors to DLF Mypad Lucknow. Under her guidance, Kumo Ramen has become a destination for soulful and traditional Japanese comfort food.
                         </p>
                     </motion.div>
                 </div>

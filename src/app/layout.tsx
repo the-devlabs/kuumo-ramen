@@ -24,8 +24,8 @@ const notoSerifJP = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
-  title: "Aurum International",
-  description: "The official website of Aurum International Restaurants.",
+  title: "Kumo Ramen — Authentic Japanese Ramen, DLF Mypad Lucknow",
+  description: "Kumo Ramen serves authentic Japanese ramen and comfort food at DLF Mypad, Lucknow. Experience the true taste of Kyoto in every bowl.",
 };
 
 export default function RootLayout({

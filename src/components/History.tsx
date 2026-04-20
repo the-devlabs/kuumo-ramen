@@ -9,7 +9,7 @@ export default function History() {
             {/* Header */}
             <div className="text-center mb-16 md:mb-24 flex flex-col items-center gap-4">
                 <span className="text-rich-black text-lg tracking-[0.2em] font-serif uppercase">
-                    Akaneya
+                    Kumo Ramen
                 </span>
                 <span className="text-ember-gold text-sm tracking-widest font-jp">
                     歴史
@@ -24,7 +24,7 @@ export default function History() {
                 {/* Left Image */}
                 <div className="relative aspect-[3/4] w-full overflow-hidden bg-soft-charcoal group">
                     <Image
-                        src="/assets/history_grill.png"
+                        src="/pic-1.webp"
                         alt="Charcoal Grill"
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -33,7 +33,7 @@ export default function History() {
                 {/* Right Image */}
                 <div className="relative aspect-[3/4] w-full overflow-hidden bg-soft-charcoal group">
                     <Image
-                        src="/assets/history_street.png"
+                        src="/pic-2.webp"
                         alt="Kyoto Street"
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -50,13 +50,13 @@ export default function History() {
                 className="max-w-2xl text-center space-y-8 text-rich-black/80 font-sans leading-relaxed tracking-wide text-sm md:text-base"
             >
                 <p>
-                    In 2009, Ignasi Elías discovers the tavern Aurum Junshinken in Kyoto and decides to fulfill a friend’s dream: to open his own restaurant. In 2011, the first sumibiyaki in Europe is born in Barcelona: Carlota Aurum.
+                    In 2018, we discovered the authentic taste of ramen in Kyoto and decided to bring it to India. In 2021, the first real Japanese ramen experience in Lucknow was born at DLF Mypad: Kumo Ramen.
                 </p>
                 <p>
-                    In 2020, a second location opens in Madrid, becoming the first European restaurant to serve Shizuoka Crown Melon. Two years later, Aurum partners with Japan’s most prestigious wagyū farm, Ito Ranch, and joins the Matsusaka Beef Association, becoming the first exporter of Matsusaka Beef in Japan’s history.
+                    In 2023, we expanded our menu to include a variety of Japanese comfort foods, becoming a beloved spot for both locals and discerning food lovers.
                 </p>
                 <p>
-                    In 2023, Aurum opens in Paris, becoming the first restaurant outside Japan to serve the holy grail of beef: Matsusaka Beef tenderloin from Ito Ranch.
+                    Today, Kumo Ramen continues to serve the most authentic and soulful bowls of ramen, staying true to our Kyoto inspiration.
                 </p>
             </motion.div>
 

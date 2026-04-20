@@ -9,7 +9,7 @@ export default function Locations() {
             {/* Background Image */}
             <div className="absolute inset-0 w-full h-full">
                 <Image
-                    src="/assets/locations_menu.png"
+                    src="/pic-5.webp"
                     alt="Menu/Locations Background"
                     fill
                     className="object-cover brightness-[0.3]" // Darken it significantly for text readability
@@ -19,43 +19,42 @@ export default function Locations() {
             {/* Content */}
             <div className="relative z-30 w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-12 text-center text-off-white">
 
-                {/* Paris */}
+                {/* Left */}
                 <div className="flex flex-col items-center gap-2 group cursor-pointer">
                     <span className="text-xl md:text-2xl font-serif text-muted-grey font-bold opacity-60 group-hover:opacity-100 transition-opacity duration-500">
-                        炭火焼
+                        本物
                     </span>
                     <h3 className="text-xl tracking-widest uppercase font-serif">
-                        Marie Aurum
+                        Authentic
                     </h3>
                     <span className="text-xs tracking-[0.2em] text-ember-gold uppercase">
-                        Paris
+                        Ramen
                     </span>
                 </div>
 
-                {/* Barcelona */}
+                {/* Center */}
                 <div className="flex flex-col items-center gap-2 group cursor-pointer scale-110">
                     <span className="text-xl md:text-2xl font-serif text-muted-grey font-bold opacity-60 group-hover:opacity-100 transition-opacity duration-500">
-                        炭火焼
+                        雲ラーメン
                     </span>
                     <h3 className="text-2xl md:text-3xl tracking-widest uppercase font-serif text-ember-gold">
-                        Carlota Aurum
+                        Kumo Ramen
                     </h3>
                     <span className="text-xs tracking-[0.2em] text-off-white uppercase">
-                        Barcelona
+                        DLF Mypad, Lucknow
                     </span>
-                    {/* Center visual accent if needed, for now just text hierarchy */}
                 </div>
 
-                {/* Madrid */}
+                {/* Right */}
                 <div className="flex flex-col items-center gap-2 group cursor-pointer">
                     <span className="text-xl md:text-2xl font-serif text-muted-grey font-bold opacity-60 group-hover:opacity-100 transition-opacity duration-500">
-                        炭火焼
+                        旨味
                     </span>
                     <h3 className="text-xl tracking-widest uppercase font-serif">
-                        Pilar Aurum
+                        Comfort
                     </h3>
                     <span className="text-xs tracking-[0.2em] text-ember-gold uppercase">
-                        Madrid
+                        Food
                     </span>
                 </div>
 

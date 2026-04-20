@@ -9,7 +9,7 @@ export default function Footer() {
 
                 {/* Left: Copyright */}
                 <div className="text-center md:text-left">
-                    &copy; {new Date().getFullYear()} Aurum Group. All rights reserved.
+                    &copy; {new Date().getFullYear()} Kumo Ramen. All rights reserved.
                 </div>
 
                 {/* Center: Legal Links */}

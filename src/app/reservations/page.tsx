@@ -6,25 +6,25 @@ import { motion } from "framer-motion";
 
 const locations = [
     {
-        id: "japan",
-        name: "Aurum Kyoto",
-        city: "Kyoto, Japan",
-        image: "/assets/reservations/japan_interior.png",
-        description: "The origin. Where tradition meets fire.",
+        id: "main-dining",
+        name: "Main Dining",
+        city: "DLF Mypad, Lucknow",
+        image: "/pic-1.webp",
+        description: "The vibrant heart of Kumo Ramen.",
     },
     {
-        id: "paris",
-        name: "Marie Aurum",
-        city: "Paris, France",
-        image: "/assets/reservations/paris_interior.png",
-        description: "Elegance and sumibiyaki in the City of Light.",
+        id: "chefs-counter",
+        name: "Chef's Counter",
+        city: "DLF Mypad, Lucknow",
+        image: "/pic-3.webp",
+        description: "An intimate view of culinary mastery.",
     },
     {
-        id: "india",
-        name: "Aurum Mumbai",
-        city: "Mumbai, India",
-        image: "/assets/reservations/india_interior.png",
-        description: "Vibrant heritage fused with Japanese mastery.",
+        id: "private-room",
+        name: "Private Room",
+        city: "DLF Mypad, Lucknow",
+        image: "/pic-5.webp",
+        description: "Exclusive dining for special occasions.",
     },
 ];
 
@@ -36,7 +36,7 @@ export default function ReservationsPage() {
                 {/* Header */}
                 <div className="text-center space-y-4">
                     <h1 className="text-4xl md:text-6xl font-serif tracking-wider">RESERVATIONS</h1>
-                    <p className="text-sm md:text-base text-white/60 tracking-widest uppercase">Select a location</p>
+                    <p className="text-sm md:text-base text-white/60 tracking-widest uppercase">Select an experience</p>
                 </div>
 
                 {/* Locations Grid */}
